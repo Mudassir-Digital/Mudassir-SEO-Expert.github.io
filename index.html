@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Mudassir - SEO Expert | Web Developer | Shopify Expert</title>
+  
+  <!-- Primary Meta Tags -->
+  <meta name="title" content="Muhammad Mudassir - SEO Expert | Web Developer | Shopify Expert">
+  <meta name="description" content="Official personal portfolio of Muhammad Mudassir. Specializing in fast, SEO-optimized, responsive websites, Shopify e-commerce engineering, and digital growth strategies.">
+  <meta name="keywords" content="Muhammad Mudassir, SEO Expert, Web Developer, Shopify Expert, Technical SEO, WordPress, React, Next.js, E-commerce, Pakistan Developer">
+  <meta name="author" content="Muhammad Mudassir">
+  
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mudassir-seo-expert.github.io/">
+  <meta property="og:title" content="Muhammad Mudassir - SEO Expert | Web Developer | Shopify Expert">
+  <meta property="og:description" content="Explore cutting-edge web development, Shopify stores, and technical SEO strategies by Muhammad Mudassir.">
+  <meta property="og:image" content="./assets/images/hero-avatar.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://mudassir-seo-expert.github.io/">
+  <meta property="twitter:title" content="Muhammad Mudassir - SEO Expert | Web Developer | Shopify Expert">
+  <meta property="twitter:description" content="Explore cutting-edge web development, Shopify stores, and technical SEO strategies by Muhammad Mudassir.">
+  <meta property="twitter:image" content="./assets/images/hero-avatar.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Outfit:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/main.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/sections.css">
+  <link rel="stylesheet" href="./css/animations.css">
+</head>
+<body>
+
+  <!-- Starry Particles Canvas -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Mouse-following Glow -->
+  <div id="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="#hero" class="logo" aria-label="Muhammad Mudassir Home">
+        &lt;<span class="logo-accent">Mudassir</span>/&gt;
+      </a>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#tech-stack" class="nav-link">Tech Stack</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#github-stats" class="nav-link">GitHub Stats</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-prompt">
+            <span class="hero-prompt-user">mudassir@dev:~$</span> whoami
+          </div>
+          <h1 class="hero-name">Hi, I'm <span class="gradient-text">Muhammad Mudassir</span> 👋</h1>
+          <div class="hero-role-badge">
+            SEO Expert | Web Developer | Shopify Expert
+          </div>
+          <p class="hero-bio">
+            I build fast, SEO-optimized, and responsive websites that rank higher and convert better. I help businesses grow online with smart strategies, clean code, and result-driven SEO.
+          </p>
+
+          <!-- Interactive Terminal Card -->
+          <div class="terminal-window margin-top-sm">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="terminal-title">mudassir@dev:~$ skills --show</span>
+            </div>
+            <div class="terminal-body">
+              <div class="prompt-line">
+                <span class="prompt-user">mudassir@dev</span>:<span class="prompt-host">~$</span> skills --show
+              </div>
+              <pre class="terminal-json" id="terminal-json-output"></pre>
+            </div>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Get In Touch
+            </a>
+            <a href="#projects" class="btn btn-secondary">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+              View Projects
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Visual Column with Avatar & Floating Badges -->
+        <div class="hero-visual reveal reveal-delay-2">
+          <div class="avatar-wrapper">
+            <img src="./assets/images/hero-avatar.jpg" alt="Muhammad Mudassir - Developer &amp; SEO Expert" class="avatar-img" width="420" height="420">
+          </div>
+          
+          <div class="floating-pill pill-top-right">
+            &lt;CODE EAT SLEEP REPEAT/&gt;
+          </div>
+          <div class="floating-pill pill-bottom-left">
+            &lt;CODE LIKE A BOSS/&gt;
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Animated Ticker Banner -->
+    <section class="ticker-section" aria-label="Tagline Ticker">
+      <div class="ticker-wrapper">
+        <div class="ticker-content">
+          <div class="ticker-item"><span>“ KEEP CODING • KEEP GROWING ”</span><span class="ticker-dot">✦</span></div>
+          <div class="ticker-item"><span>“ BUILD • RANK • GROW • REPEAT ”</span><span class="ticker-dot">✦</span></div>
+          <div class="ticker-item"><span>“ KEEP CODING • KEEP GROWING ”</span><span class="ticker-dot">✦</span></div>
+          <div class="ticker-item"><span>“ BUILD • RANK • GROW • REPEAT ”</span><span class="ticker-dot">✦</span></div>
+        </div>
+        <div class="ticker-content" aria-hidden="true">
+          <div class="ticker-item"><span>“ KEEP CODING • KEEP GROWING ”</span><span class="ticker-dot">✦</span></div>
+          <div class="ticker-item"><span>“ BUILD • RANK • GROW • REPEAT ”</span><span class="ticker-dot">✦</span></div>
+          <div class="ticker-item"><span>“ KEEP CODING • KEEP GROWING ”</span><span class="ticker-dot">✦</span></div>
+          <div class="ticker-item"><span>“ BUILD • RANK • GROW • REPEAT ”</span><span class="ticker-dot">✦</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Tech Stack Grid (21 Cards) -->
+    <section id="tech-stack" class="tech-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <div>
+            <h2 class="section-title">TECH STACK</h2>
+            <p class="section-subtitle">Technologies, frameworks, and optimization tools I specialize in</p>
+          </div>
+        </div>
+
+        <div class="tech-grid reveal reveal-delay-1">
+          <!-- 1. SEO -->
+          <div class="tech-card">
+            <div class="tech-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </div>
+            <span class="tech-name">SEO</span>
+          </div>
+
+          <!-- 2. Technical SEO -->
+          <div class="tech-card">
+            <div class="tech-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ec4899" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            </div>
+            <span class="tech-name">Technical SEO</span>
+          </div>
+
+          <!-- 3. On-Page SEO -->
+          <div class="tech-card">
+            <div class="tech-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#06b6d4" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            </div>
+            <span class="tech-name">On-Page SEO</span>
+          </div>
+
+          <!-- 4. Off-Page SEO -->
+          <div class="tech-card">
+            <div class="tech-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+            </div>
+            <span class="tech-name">Off-Page SEO</span>
+          </div>
+
+          <!-- 5. WordPress -->
+          <div class="tech-card">
+            <div class="tech-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10"/></svg>
+            </div>
+            <span class="tech-name">WordPress</span>
+          </div>
+
+          <!-- 6. Shopify -->
+          <div class="tech-card">
+            <div class="tech-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/></svg>
+            </div>
+            <span class="tech-name">Shopify</span>
+          </div>
+
+          <!-- 7. WooCommerce -->
+          <div class="tech-card">
+            <div class="tech-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </div>
+            <span class="tech-name">WooCommerce</span>
+          </div>
+
+          <!-- 8. HTML5 -->
+          <div class="tech-card">
+            <div class="tech-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <span class="tech-name">HTML5</span>
+          </div>
+
+          <!-- 9. CSS3 -->
+          <div class="tech-card">
+            <div class="tech-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            </div>
+            <span class="tech-name">CSS3</span>
+          </div>
+
+          <!-- 10. JavaScript -->
+          <div class="tech-card">
+            <div class="tech-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#eab308" stroke-width="2"><path d="M16 18l6-6-6-6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <span class="tech-name">JavaScript</span>
+          </div>
+
+          <!-- 11. React -->
+          <div class="tech-card">
+            <div class="tech-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#06b6d4" stroke-width="2"><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(90 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(150 12 12)"/></svg>
+            </div>
+            <span class="tech-name">React</span>
+          </div>
+
+          <!-- 12. Next.js -->
+          <div class="tech-card">
+            <div class="tech-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M16 12l-4-4v8z"/></svg>
+            </div>
+            <span class="tech-name">Next.js</span>
+          </div>
+
+          <!-- 13. PHP -->
+          <div class="tech-card">
+            <div class="tech-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2"><ellipse cx="12" cy="12" rx="9" ry="6"/></svg>
+            </div>
+            <span class="tech-name">PHP</span>
+          </div>
+
+          <!-- 14. MySQL -->
+          <div class="tech-card">
+            <div class="tech-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0284c7" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </div>
+            <span class="tech-name">MySQL</span>
+          </div>
+
+          <!-- 15. Tailwind CSS -->
+          <div class="tech-card">
+            <div class="tech-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2"><path d="M17.5 19C15 19 13 16.5 13 14c0-2.5 2.5-4.5 5-4.5 3 0 4.5 2 4.5 4.5 0 3.5-3 5-5 5z"/><path d="M6.5 14C4 14 2 11.5 2 9c0-2.5 2.5-4.5 5-4.5 3 0 4.5 2 4.5 4.5 0 3.5-3 5-5 5z"/></svg>
+            </div>
+            <span class="tech-name">Tailwind CSS</span>
+          </div>
+
+          <!-- 16. Git -->
+          <div class="tech-card">
+            <div class="tech-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f97316" stroke-width="2"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 9v12"/><path d="M18 15a9 9 0 0 0-9-9H6"/></svg>
+            </div>
+            <span class="tech-name">Git</span>
+          </div>
+
+          <!-- 17. GitHub -->
+          <div class="tech-card">
+            <div class="tech-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </div>
+            <span class="tech-name">GitHub</span>
+          </div>
+
+          <!-- 18. Google Analytics -->
+          <div class="tech-card">
+            <div class="tech-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <span class="tech-name">Google Analytics</span>
+          </div>
+
+          <!-- 19. Google Search Console -->
+          <div class="tech-card">
+            <div class="tech-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <span class="tech-name">Search Console</span>
+          </div>
+
+          <!-- 20. Ahrefs -->
+          <div class="tech-card">
+            <div class="tech-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><polygon points="12 2 19 21 12 17 5 21 12 2"/></svg>
+            </div>
+            <span class="tech-name">Ahrefs</span>
+          </div>
+
+          <!-- 21. SEMrush -->
+          <div class="tech-card">
+            <div class="tech-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ec4899" stroke-width="2"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+            </div>
+            <span class="tech-name">SEMrush</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. About Me & Featured Projects -->
+    <section id="about" class="content-grid-section">
+      <div class="container">
+        <div class="about-projects-layout">
+          
+          <!-- About Me Column -->
+          <div class="glass-card reveal">
+            <div class="about-card-body">
+              <div class="section-header" style="margin-bottom: 1.2rem;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                <h2 class="section-title" style="font-size: 1.5rem;">ABOUT ME</h2>
+              </div>
+
+              <div class="about-list">
+                <div class="about-item">
+                  <div class="about-item-icon">🚀</div>
+                  <span>SEO Expert with proven ranking &amp; conversion results</span>
+                </div>
+                <div class="about-item">
+                  <div class="about-item-icon">💻</div>
+                  <span>Building fast, responsive modern web applications</span>
+                </div>
+                <div class="about-item">
+                  <div class="about-item-icon">📈</div>
+                  <span>Helping businesses scale organic search traffic</span>
+                </div>
+                <div class="about-item">
+                  <div class="about-item-icon">🌐</div>
+                  <span>Shopify &amp; WordPress custom store specialist</span>
+                </div>
+                <div class="about-item">
+                  <div class="about-item-icon">💖</div>
+                  <span>Always mastering new technologies &amp; frameworks</span>
+                </div>
+              </div>
+
+              <!-- Animated Code Snippet Block -->
+              <div class="code-snippet margin-top-sm">
+                <span style="color:#ec4899">while</span>(<span style="color:#06b6d4">alive</span>) {<br>
+                &nbsp;&nbsp;<span style="color:#a855f7">keepLearning</span>();<br>
+                &nbsp;&nbsp;<span style="color:#a855f7">keepCoding</span>();<br>
+                &nbsp;&nbsp;<span style="color:#a855f7">keepGrowing</span>();<br>
+                }
+              </div>
+            </div>
+          </div>
+
+          <!-- Featured Projects Column -->
+          <div id="projects" class="reveal reveal-delay-2">
+            <div class="section-header" style="margin-bottom: 1.2rem;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+              <h2 class="section-title" style="font-size: 1.5rem;">FEATURED PROJECTS</h2>
+            </div>
+
+            <div class="projects-container" id="featured-projects-list">
+              <!-- Dynamically populated from js/projects-data.js -->
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Live GitHub Statistics Section -->
+    <section id="github-stats" class="github-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          <div>
+            <h2 class="section-title">GITHUB STATS</h2>
+            <p class="section-subtitle">Real-time public data fetched via GitHub REST API for @Mudassir-SEO-Expert</p>
+          </div>
+        </div>
+
+        <!-- 4 Metric Cards -->
+        <div class="github-metrics-grid reveal reveal-delay-1">
+          <div class="glass-card metric-card">
+            <div class="metric-icon icon-purple">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <div>
+              <div class="metric-val" id="gh-total-stars">...</div>
+              <div class="metric-lbl">Total Stars</div>
+            </div>
+          </div>
+
+          <div class="glass-card metric-card">
+            <div class="metric-icon icon-cyan">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <div>
+              <div class="metric-val" id="gh-public-repos">...</div>
+              <div class="metric-lbl">Public Repos</div>
+            </div>
+          </div>
+
+          <div class="glass-card metric-card">
+            <div class="metric-icon icon-pink">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <div class="metric-val" id="gh-followers">...</div>
+              <div class="metric-lbl">Followers</div>
+            </div>
+          </div>
+
+          <div class="glass-card metric-card">
+            <div class="metric-icon icon-blue">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <div>
+              <div class="metric-val" id="gh-created-at">...</div>
+              <div class="metric-lbl">Member Since</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2 Details Cards (Language Breakdown & GitHub Profile Action) -->
+        <div class="github-details-grid reveal reveal-delay-2">
+          <div class="glass-card chart-card-body">
+            <h3 style="font-size: 1.1rem; margin-bottom: 0.8rem; color: #ffffff;">Language Usage Breakdown</h3>
+            <div id="gh-language-container">
+              <div style="color: var(--text-muted); font-size: 0.9rem; text-align: center; padding: 1rem;">Loading language data...</div>
+            </div>
+          </div>
+
+          <div class="glass-card chart-card-body" style="display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: 1rem;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            <div>
+              <h3 style="font-size: 1.2rem; color: #ffffff; margin-bottom: 0.3rem;">Official GitHub Profile</h3>
+              <p style="font-size: 0.9rem; color: var(--text-muted);">Explore open-source repositories and public code contributions directly on GitHub.</p>
+            </div>
+            <a href="https://github.com/Mudassir-SEO-Expert" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Visit GitHub Profile ➔
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. Achievements Section -->
+    <section id="achievements" class="achievements-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+          <div>
+            <h2 class="section-title">ACHIEVEMENTS</h2>
+            <p class="section-subtitle">Core competencies and professional honors</p>
+          </div>
+        </div>
+
+        <div class="achievements-grid reveal reveal-delay-1">
+          <!-- 1. SEO Master -->
+          <div class="glass-card achievement-card">
+            <div class="achievement-icon">🏆</div>
+            <div class="achievement-title">SEO MASTER</div>
+          </div>
+
+          <!-- 2. Top Contributor -->
+          <div class="glass-card achievement-card">
+            <div class="achievement-icon">⭐</div>
+            <div class="achievement-title">TOP CONTRIBUTOR</div>
+          </div>
+
+          <!-- 3. Fast Learner -->
+          <div class="glass-card achievement-card">
+            <div class="achievement-icon">🚀</div>
+            <div class="achievement-title">FAST LEARNER</div>
+          </div>
+
+          <!-- 4. Creative Developer -->
+          <div class="glass-card achievement-card">
+            <div class="achievement-icon">💜</div>
+            <div class="achievement-title">CREATIVE DEVELOPER</div>
+          </div>
+
+          <!-- 5. Open Source Contributor -->
+          <div class="glass-card achievement-card">
+            <div class="achievement-icon">💻</div>
+            <div class="achievement-title">OPEN SOURCE</div>
+          </div>
+
+          <!-- 6. Problem Solver -->
+          <div class="glass-card achievement-card">
+            <div class="achievement-icon">🌍</div>
+            <div class="achievement-title">PROBLEM SOLVER</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact & Social Media Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="section-header reveal" style="justify-content: center; text-align: center;">
+          <div>
+            <h2 class="section-title" style="font-size: 2.2rem; justify-content: center;">LET'S CONNECT</h2>
+            <p class="section-subtitle">Have a project in mind or want to collaborate? Drop a message!</p>
+          </div>
+        </div>
+
+        <!-- 5 Clickable Social Cards -->
+        <div class="social-cards-grid reveal reveal-delay-1">
+          <!-- Email Card -->
+          <a href="mailto:opmudassir882@gmail.com" class="glass-card social-card">
+            <div class="social-card-icon icon-pink">✉️</div>
+            <div class="social-card-title">Email</div>
+            <div class="social-card-val">opmudassir882@gmail.com</div>
+          </a>
+
+          <!-- GitHub Card -->
+          <a href="https://github.com/Mudassir-SEO-Expert" target="_blank" rel="noopener noreferrer" class="glass-card social-card">
+            <div class="social-card-icon icon-purple">🐙</div>
+            <div class="social-card-title">GitHub</div>
+            <div class="social-card-val">Mudassir-SEO-Expert</div>
+          </a>
+
+          <!-- LinkedIn Card -->
+          <a href="https://www.linkedin.com/in/m-mudassir-seo/" target="_blank" rel="noopener noreferrer" class="glass-card social-card">
+            <div class="social-card-icon icon-cyan">💼</div>
+            <div class="social-card-title">LinkedIn</div>
+            <div class="social-card-val">m-mudassir-seo</div>
+          </a>
+
+          <!-- Instagram Card -->
+          <a href="https://www.instagram.com/mudassirop882/" target="_blank" rel="noopener noreferrer" class="glass-card social-card">
+            <div class="social-card-icon icon-pink">📸</div>
+            <div class="social-card-title">Instagram</div>
+            <div class="social-card-val">@mudassirop882</div>
+          </a>
+
+          <!-- Portfolio Card -->
+          <a href="https://mudassir-seo-expert.github.io/" class="glass-card social-card">
+            <div class="social-card-icon icon-blue">🌐</div>
+            <div class="social-card-title">Portfolio</div>
+            <div class="social-card-val">Live Web Version</div>
+          </a>
+        </div>
+
+        <!-- Contact Form Card -->
+        <div class="glass-card contact-form-card reveal reveal-delay-2">
+          <form id="contact-form" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="contact-name" class="form-label">Your Name *</label>
+                <input type="text" id="contact-name" class="form-input" placeholder="e.g. John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-email" class="form-label">Your Email *</label>
+                <input type="email" id="contact-email" class="form-input" placeholder="e.g. john@example.com" required>
+              </div>
+              <div class="form-group full-width">
+                <label for="contact-subject" class="form-label">Subject</label>
+                <input type="text" id="contact-subject" class="form-input" placeholder="Project Inquiry / SEO Audit">
+              </div>
+              <div class="form-group full-width">
+                <label for="contact-message" class="form-label">Message *</label>
+                <textarea id="contact-message" class="form-textarea" rows="4" placeholder="Tell me about your project or goal..." required></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Send Direct Message (Mailto Client)
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-quote">“ Always learning. Always building. Always improving. ”</p>
+      <p class="footer-copy">© 2026 Muhammad Mudassir • Built with ❤️, HTML5, CSS3 &amp; Vanilla JavaScript</p>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog" aria-labelledby="modal-project-title">
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close-btn" aria-label="Close modal">&times;</button>
+      <div style="font-size: 0.8rem; font-weight: 700; color: var(--neon-cyan); margin-bottom: 0.3rem;" id="modal-project-category"></div>
+      <h3 style="font-size: 1.5rem; color: #ffffff; margin-bottom: 0.8rem;" id="modal-project-title"></h3>
+      <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.2rem;" id="modal-project-desc"></p>
+      <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.5rem;" id="modal-project-tags"></div>
+      
+      <div style="display: flex; gap: 1rem;">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="modal-demo-btn">View Live Demo</a>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="modal-github-btn">Source Code</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript Modules -->
+  <script src="./js/projects-data.js"></script>
+  <script src="./js/particles.js"></script>
+  <script src="./js/terminal.js"></script>
+  <script src="./js/github.js"></script>
+  <script src="./js/projects.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>

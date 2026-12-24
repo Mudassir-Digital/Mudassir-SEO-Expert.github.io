@@ -106,7 +106,7 @@
       }
 
       // Construct mailto URL as primary working client action
-      const mailtoUrl = `mailto:mrmudassir@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`)}`;
+      const mailtoUrl = `mailto:opmudassir882@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`)}`;
       
       // Open mailto link
       window.location.href = mailtoUrl;

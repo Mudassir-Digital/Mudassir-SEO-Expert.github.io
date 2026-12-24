@@ -56,6 +56,14 @@
     });
   }
 
+  // Hide a link button when the project has no URL
+  function setLink(btn, url) {
+    if (!btn) return;
+    btn.style.display = url ? '' : 'none';
+    if (url) btn.href = url;
+    else btn.removeAttribute('href');
+  }
+
   function openProjectModal(proj) {
     if (!modalOverlay) return;
 
@@ -69,8 +77,8 @@
         .join('');
     }
 
-    if (modalDemoBtn) modalDemoBtn.href = proj.demoUrl;
-    if (modalGithubBtn) modalGithubBtn.href = proj.githubUrl;
+    setLink(modalDemoBtn, proj.demoUrl);
+    setLink(modalGithubBtn, proj.githubUrl);
 
     modalOverlay.classList.add('active');
     document.body.style.overflow = 'hidden';

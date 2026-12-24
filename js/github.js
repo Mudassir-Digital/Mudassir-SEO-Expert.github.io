@@ -1,13 +1,13 @@
 /**
  * GITHUB REST API INTEGRATION
- * Fetches real public statistics for Mudassir-SEO-Expert.
+ * Fetches real public statistics for Mudassir-Digital.
  * Displays "Data unavailable" if fetch fails or rate limited.
  */
 
 (function () {
   'use strict';
 
-  const GITHUB_USERNAME = 'Mudassir-SEO-Expert';
+  const GITHUB_USERNAME = 'Mudassir-Digital';
 
   const elRepos = document.getElementById('gh-public-repos');
   const elFollowers = document.getElementById('gh-followers');

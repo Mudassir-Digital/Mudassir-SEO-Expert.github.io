@@ -9,7 +9,7 @@
 - **Futuristic Cyberpunk Aesthetic**: High-contrast dark background (`#07080c`), glowing neon purple, pink, cyan accents, glassmorphism cards, and radial ambient lighting.
 - **Starry Background Particles**: Lightweight vanilla HTML5 canvas engine rendering twinkling star particles and subtle mouse interaction.
 - **Interactive Terminal Card**: Real-time typing animation widget displaying skills JSON schema and prompt commands.
-- **Live GitHub REST API Data**: Dynamic fetching for `@Mudassir-SEO-Expert` showing real public repos, followers, following, creation date, and language distribution with a graceful fallback state ("Data unavailable").
+- **Live GitHub REST API Data**: Dynamic fetching for `@Mudassir-Digital` showing real public repos, followers, following, creation date, and language distribution with a graceful fallback state ("Data unavailable").
 - **Modular Data Structure**: All project links and metadata stored in an easy-to-edit JavaScript data file (`js/projects-data.js`).
 - **Interactive Project Modals**: Highlighting SEO audit dashboards, Shopify store customizations, WordPress builds, and agency solutions.
 - **Accessible & Responsive**: Optimized for desktop, tablet, and mobile displays with zero horizontal overflow, keyboard navigation accessibility, and fast load times without heavy external dependencies.
@@ -79,7 +79,7 @@ Because this project uses vanilla web standards, no `npm install` or build step 
 3. In your repository settings, navigate to **Pages**.
 4. Under **Build and deployment** -> **Source**, select `Deploy from a branch` and set the branch to `main` / `root (/)`.
 5. Save the configuration. Your site will automatically go live at:
-   `https://mudassir-seo-expert.github.io/`
+   `https://mudassir-digital.github.io/Mudassir-SEO-Expert.github.io/`
 
 ---
 
